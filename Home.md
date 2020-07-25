@@ -1,38 +1,59 @@
 # PHP-Diff
 
-## Custom Renderer
+## Introduction
 
-```PHP
-<?php
+A comprehensive library for generating differences between two hashable objects (strings or arrays).
+Generated differences can be rendered in all the standard formats including:
 
-declare(strict_types=1);
+* Unified
+* Context
+* Inline HTML
+* Side by Side HTML
+* Unified HTML
+* Unified Commandline colored output
 
-use jblond\Diff\Renderer\Html\SideBySide;
+The logic behind the core of the diff engine (ie, the sequence matcher) is primarily based on the Python difflib
+package. The reason for doing so is primarily because of its high degree of accuracy.
 
-class CustomSideBySideextends SideBySide
-{
-    /**
-     * Generates a string representation of the opening of a predefined table and its header with titles from options.
-     *
-     * @return string HTML code representation of a table's header.
-     */
-    public function generateDiffHeader(): string
-    {
-        return <<<HTML
-<table class="Differences DifferencesSideBySide">
-    <thead>
-        <tr>
-            <th colspan="4">This is my overridden header</th>
-        </tr>
-    </thead>
-HTML;
-    }
 
-}
-```
+## Requirements
 
-```PHP
-//$renderer = new SideBySide();
-$renderer = new CustomSideBySide();
-echo $diff->Render($renderer);
-```
+* PHP 7.2 or greater
+* PHP Multibyte String
+* [jblond/php-cli](https://github.com/jblond/php-cli)
+
+## Issues and feature requests
+
+If you've found a bug or have an idea for new functionality, 
+feel free to report it on the [Issue Tracker](https://github.com/JBlond/php-diff/issues).
+Just search upfront for any related issues.
+
+## Output Examples
+
+#### HTML Side By Side
+
+![HTML Side By Side](assets/htmlSideBySide.png "HTML Side By Side")
+
+#### HTML Side By Side Dark Theme
+
+![HTML Side By Side Dark Theme](assets/htmlSidebySideDarkTheme.png "HTML Side By Side Dark Theme")
+
+#### HTML Inline
+
+![HTML Inline](assets/htmlInline.png "HTML Inline")
+
+#### HTML Unified
+
+![HTML Unified](assets/htmlUnified.png "HTML Unified")
+
+#### Text Unified
+
+![Text Unified](assets/textUnified.png "Text Unified")
+
+#### Text Context
+
+![Text Context](assets/textContext.png "Text Context")
+
+#### Console Unified
+
+![Console Unified](assets/textUnifiedCli.png "Console Unified")
