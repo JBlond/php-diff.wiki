@@ -42,8 +42,8 @@ $options  | array           |           | Array of options with option/value pai
 
 Options can be set by passing them to the constructor or by calling method `MainRenderer::setOptions`.
 
-**Note:** Besides the predefined options, it's possible to pass 'custom' options. They will not be used, but once such an 
-option is set, it can't be removed anymore by using above method.
+**Note:** Besides the predefined options, it's possible to pass 'custom' options. They will not be used, but once such 
+options are set, it can't be removed anymore by using the above method.
 
 Name            | Type         | Default  | Description
 --------------- | ------------ | -------- | -----------
