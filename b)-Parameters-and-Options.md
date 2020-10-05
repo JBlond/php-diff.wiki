@@ -80,8 +80,8 @@ $options  | array           |           | Array of options with option/value pai
 Name            | Type         | Default             | Description
 --------------- | ------------ | ------------------- | -----------
 format          | string       | 'html'              | The format of the input texts.<br>If set to `'plain'`, the content will be treated as plain text.<br>If set to `'html'`, the content will be treated as HTML and the renderer will convert special characters to html enitites.
-deleteMarkers   | array        | ['<del>', '</del>'] | Markers for removed text.
-insertMarkers   | array        | ['<ins>', '</ins>'] | Markers for inserted text.
+deleteMarkers   | array        | ['\<del>', '\</del>'] | Markers for removed text.
+insertMarkers   | array        | ['\<ins>', '\</ins>'] | Markers for inserted text.
 title1          | string       | 'Version1'          | Title of the 1st version<br>Used in the table header of the rendered output.
 title1          | string       | 'Version2'          | Title of the 2nd version<br>Used in the table header of the rendered output.
 
@@ -100,8 +100,8 @@ $options  | array           |           | Array of options with option/value pai
 Name            | Type         | Default             | Description
 --------------- | ------------ | ------------------- | -----------
 format          | string       | 'html'              | The format of the input texts.<br>If set to `'plain'`, the content will be treated as plain text.<br>If set to `'html'`, the content will be treated as HTML and the renderer will convert special characters to html enitites.
-deleteMarkers   | array        | ['<del>', '</del>'] | Markers for removed text.
-insertMarkers   | array        | ['<ins>', '</ins>'] | Markers for inserted text.
+deleteMarkers   | array        | ['\<del>', '\</del>'] | Markers for removed text.
+insertMarkers   | array        | ['\<ins>', '\</ins>'] | Markers for inserted text.
 title1          | string       | 'Version1'          | Title of the 1st version<br>Used in the table header of the rendered output.
 title1          | string       | 'Version2'          | Title of the 2nd version<br>Used in the table header of the rendered output.
 
@@ -120,8 +120,8 @@ $options  | array           |           | Array of options with option/value pai
 Name            | Type         | Default             | Description
 --------------- | ------------ | ------------------- | -----------
 format          | string       | 'html'              | The format of the input texts.<br>If set to `'plain'`, the content will be treated as plain text.<br>If set to `'html'`, the content will be treated as HTML and the renderer will convert special characters to html enitites.
-deleteMarkers   | array        | ['<del>', '</del>'] | Markers for removed text.
-insertMarkers   | array        | ['<ins>', '</ins>'] | Markers for inserted text.
+deleteMarkers   | array        | ['\<del>', '\</del>'] | Markers for removed text.
+insertMarkers   | array        | ['\<ins>', '\</ins>'] | Markers for inserted text.
 title1          | string       | 'Version1'          | Title of the 1st version<br>Used in the table header of the rendered output.
 title1          | string       | 'Version2'          | Title of the 2nd version<br>Used in the table header of the rendered output.
 
